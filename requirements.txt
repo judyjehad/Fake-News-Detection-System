@@ -1,0 +1,13 @@
+# Keep constraints tight enough to avoid known binary incompatibilities (NumPy/Pandas/Sklearn).
+pandas>=2.2,<3
+numpy>=2.2,<2.4
+scikit-learn>=1.6,<2
+
+torch>=2.0
+transformers>=4.5
+tqdm>=4.60
+
+streamlit>=1.45,<2
+nest_asyncio>=1.6
+textblob>=0.19
+lime>=0.2.0.1
